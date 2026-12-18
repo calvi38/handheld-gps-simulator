@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Handheld GPS Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="simulator.js" defer></script>
+  </head>
+  <body>
+    <main id="gps-demo">
+      <h1>Handheld GPS Simulator</h1>
+      <div class="device">
+        <div class="screen">
+          <div class="top">
+            <span id="gp-title">GPS NAVIGATOR</span><span>SIMULATED FIX</span>
+          </div>
+          <div id="gp-content" class="display"></div>
+        </div>
+        <div class="controls">
+          <span></span
+          ><button
+            class="key"
+            data-key="up"
+            aria-label="Select previous waypoint"
+          >
+            ▲</button
+          ><span></span>
+          <button class="key" data-key="left" aria-label="Previous screen">
+            ◀</button
+          ><button class="key center" data-key="ok">OK</button
+          ><button class="key" data-key="right" aria-label="Next screen">
+            ▶
+          </button>
+          <span></span
+          ><button
+            class="key"
+            data-key="down"
+            aria-label="Select next waypoint"
+          >
+            ▼</button
+          ><span></span>
+        </div>
+        <div
+          style="
+            text-align: center;
+            font-size: 9px;
+            color: #b5c7c0;
+            margin-top: 13px;
+            letter-spacing: 2px;
+          "
+        >
+          OFFLINE GPS · ESP32-S3
+        </div>
+      </div>
+      <div class="actions">
+        <button class="act" id="gp-move">Walk 50 meters</button>
+        <button class="act" id="gp-turn">Turn 45°</button>
+        <button class="act" id="gp-reset">Reset demo</button>
+      </div>
+      <div id="gp-notice" class="notice" role="status">
+        Use ◀ ▶ to change screens and ▲ ▼ to select items.
+      </div>
+      <p class="hint">
+        All coordinates are synthetic. Waypoints are stored for the current
+        session.
+      </p>
+    </main>
+  </body>
+</html>
